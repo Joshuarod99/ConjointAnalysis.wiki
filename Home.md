@@ -1,1 +1,1 @@
-Conjoint Analysis
+<iframe title="ConjointPython - Page 1" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=cac1e744-ccc0-4f4b-b00d-f05faf1d4407&autoAuth=true&ctid=0bd4db6b-56cb-48f8-9c82-040b65b69104&config=eyJjbHVzdGVyVXJsIjoiaHR0cHM6Ly93YWJpLXBhYXMtMS1zY3VzLXJlZGlyZWN0LmFuYWx5c2lzLndpbmRvd3MubmV0LyJ9" frameborder="0" allowFullScreen="true"></iframe>
